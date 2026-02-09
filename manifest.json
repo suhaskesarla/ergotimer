@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "FlowState AI",
+  "version": "1.4",
+  "description": "Ergo timer with a Smart Wellness Coach.",
+  "permissions": [ "notifications", "alarms", "storage" ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

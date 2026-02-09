@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            width: 250px;
+            padding: 15px;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            background: #fff;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        #startBtn {
+            background: #00b894;
+        }
+
+        #pauseBtn {
+            background: #d63031;
+            display: none;
+        }
+
+        #status {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #2d3436;
+            font-weight: bold;
+        }
+
+        #coachBox {
+            margin-top: 10px;
+            padding: 8px;
+            background: #f1f2f6;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #636e72;
+            font-style: italic;
+            min-height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .row {
+            display: flex;
+            gap: 5px;
+            margin-top: 8px;
+        }
+
+        .secondary-btn {
+            flex: 1;
+            padding: 8px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        #skipBtn {
+            background: #fdcb6e;
+            color: #2d3436;
+        }
+
+        #muteBtn {
+            background: #b2bec3;
+        }
+
+        #resetBtn {
+            background: #636e72;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div style="font-size: 10px; color: #b2bec3; letter-spacing: 1px;">FLOWSTATE AI</div>
+    <div id="status">Status: Off</div>
+    <div id="coachBox">Waiting for routine...</div>
+
+    <button id="startBtn" class="btn">Start Routine</button>
+    <button id="pauseBtn" class="btn">Pause</button>
+
+    <div class="row">
+        <button id="skipBtn" class="secondary-btn">Skip Stage</button>
+        <button id="muteBtn" class="secondary-btn">Mute</button>
+    </div>
+
+    <button id="resetBtn" class="btn">Reset All</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
